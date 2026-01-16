@@ -1,0 +1,5 @@
+cd /home/ubuntu/vercel-docs
+git remote add origin https://github.com/tapssmajojo554-sketch/vercel-troubleshooting-docs.git
+git branch -M main
+git push -u origin main
+
